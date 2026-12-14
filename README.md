@@ -1,4 +1,4 @@
-:::writing{variant="document" id="62841"}
+
 # Frontend Engineering Lab
 
 Welcome to my Frontend Engineering Lab repository!
@@ -37,4 +37,4 @@ Livia Mary Rose
 ---
 
 *Learning, building, and experimenting with frontend technologies.* ✨
-:::
+
