@@ -5,7 +5,7 @@ Welcome to my Frontend Engineering Lab repository!
 
 This repository contains my practical laboratory exercises and projects developed as part of my Frontend Engineering coursework.
 
-The projects is this repo are really simple and great for beginers to get an understanding of the basics of FromtEnd Engineering.
+The projects is this repo are really simple and great for beginers to get an understanding of the basics of FrontEnd Engineering.
 
 ## Technologies
 
