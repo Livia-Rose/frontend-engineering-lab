@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+</head>
+<body>
+
+    <center>
+        <h1>Event Registration Form</h1>
+        <p>Register now and be a part of our exciting event!</p>
+        <hr width="50%">
+    </center>
+
+    <br>
+
+    <center>
+    <form>
+        <table cellpadding="8">
+
+            <tr>
+                <td><b>Full Name:</b></td>
+                <td><input type="text" name="name" placeholder="Enter your name" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Email:</b></td>
+                <td><input type="email" name="email" placeholder="Enter your email" required></td>
+            </tr>
+
+            <tr>
+                <td><b>Phone Number:</b></td>
+                <td><input type="tel" name="phone" placeholder="Enter phone number" required></td>
+            </tr>
+
+            <tr>
+                <td><b>College Name:</b></td>
+                <td><input type="text" name="college" placeholder="Enter college name"></td>
+            </tr>
+
+            <tr>
+                <td><b>Event Name:</b></td>
+                <td>
+                    <select name="event" required>
+                        <option value="">Select Event</option>
+                        <option>Technical Workshop</option>
+                        <option>Hackathon</option>
+                        <option>Cultural Fest</option>
+                        <option>Seminar</option>
+                        <option>Sports Event</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Participation Type:</b></td>
+                <td>
+                    <input type="radio" name="type" value="Individual"> Individual
+                    <input type="radio" name="type" value="Team"> Team
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Event Date:</b></td>
+                <td><input type="date" name="eventdate"></td>
+            </tr>
+
+            <tr>
+                <td><b>Special Requirements:</b></td>
+                <td><textarea name="requirements" rows="3" cols="22" placeholder="Any special requirements?"></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <br>
+                    <input type="submit" value="Register for Event">
+                    &nbsp;
+                    <input type="reset" value="Clear Form">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+    </center>
+
+    <br>
+    <hr width="50%">
+
+    <center>
+        <p><i>We look forward to seeing you there!</i></p>
+    </center>
+
+</body>
+</html>
