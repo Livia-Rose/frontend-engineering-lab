@@ -1,0 +1,91 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eee6fa, #d8c8ef, #f5edfc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator {
+    background: #fbf9ff;
+    padding: 28px;
+    border-radius: 25px;
+    width: 320px;
+    box-shadow: 0 15px 35px rgba(112, 81, 151, 0.2);
+}
+
+h2 {
+    color: #75549a;
+    text-align: center;
+    font-size: 26px;
+    margin-top: 0;
+}
+
+#display {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 20px;
+    padding: 12px;
+    font-size: 26px;
+    text-align: right;
+    color: #604c76;
+    background: #eee6f8;
+    border: none;
+    border-radius: 14px;
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+    font-size: 19px;
+    font-weight: 600;
+    color: #684e88;
+    background: #f0e9f8;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #d9c7ed;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:nth-child(4n),
+button:nth-child(17) {
+    background: #d8c5ec;
+}
+
+button:nth-child(16) {
+    background: #9673bb;
+    color: white;
+}
+
+button:nth-child(16):hover {
+    background: #79559f;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 90%;
+        padding: 20px;
+    }
+}
